@@ -51,7 +51,7 @@
     <button class="filter-btn" data-filter="iluminador">Iluminador</button>
     <button class="filter-btn" data-filter="polvos">Polvos</button>
     <button class="filter-btn" data-filter="paletas">Paletas</button>
-    <button class="filter-btn" data-filter="Formulario">Formulario</button>
+    <button id="formulario" class="filter-btn">Formulario</button>
 
   </nav>
   </header>
@@ -423,40 +423,40 @@
   <section class="skincare">
     <div>
       <h2>Skincare 🌿</h2>
-    <img src="skincare.webp" alt="Productos de Skincare Jarusa" />
-    <h3>Los mejores productos para el cuidado de la piel</h3>
-    <p>
-      Además del maquillaje, cuidamos tu piel con ingredientes naturales y fórmulas efectivas para que tu rostro
-      luzca radiante y saludable.
-    </p>
+      <img src="skincare.webp" alt="Productos de Skincare Jarusa" />
+      <h3>Los mejores productos para el cuidado de la piel</h3>
+      <p>
+        Además del maquillaje, cuidamos tu piel con ingredientes naturales y fórmulas efectivas para que tu rostro
+        luzca radiante y saludable.
+      </p>
     </div>
     <div>
       <h2>Mascariilla</h2>
       <img src="jarusa.jfif" alt="Productos de Skincare Jarusa">
       <h3>Complementa tu rutina de skincare</h3>
       <p class="price">S/2.00</p>
-        <button class="add-to-cart-btn">Agregar al carrito</button>
+      <button class="add-to-cart-btn">Agregar al carrito</button>
     </div>
     <div>
       <h2>Acido Hialuronico</h2>
       <img src="jarusa2.jfif" alt="Productos de Skincare Jarusa">
       <h3>Es hora de aplicar tu Acido Hialuronico</h3>
       <p class="price">S/22.00</p>
-        <button class="add-to-cart-btn">Agregar al carrito</button>
+      <button class="add-to-cart-btn">Agregar al carrito</button>
     </div>
     <div>
       <h2>Agua Micelar</h2>
       <img src="jarusa3.jfif" alt="Productos de Skincare Jarusa">
       <h3>Para que remuevas tu maquillaje</h3>
       <p class="price">S/20.00</p>
-        <button class="add-to-cart-btn">Agregar al carrito</button>
+      <button class="add-to-cart-btn">Agregar al carrito</button>
     </div>
     <div>
       <h2>Agua de rosas</h2>
       <img src="jaru.o0jr9r-1721009061182" alt="">
       <h3>Tonifica tu rostro </h3>
       <p class="price">S/15.00</p>
-        <button class="add-to-cart-btn">Agregar al carrito</button>
+      <button class="add-to-cart-btn">Agregar al carrito</button>
     </div>
 
 
@@ -576,7 +576,14 @@
     document.getElementById("enterProductsBtn").addEventListener("click", () => {
       document.getElementById("jarusaModal").style.display = "none";
       mostrarSecuencialmente();
-    });</script>
+    });
+
+    document.getElementById("formulario").addEventListener("click", function (){
+      window.location.href = "formulario/";
+    })
+
+
+  </script>
 
 </body>
 

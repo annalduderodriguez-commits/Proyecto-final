@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <h1 class="sesion17">💖BIENVENIDOS A NUESTRA PAGINA💖</h1>
+    <div class="caja1">
+        <div class="caja_a"></div>
+        <p>
+        <h2>Gracias por su interés en nuestros productos. Nos agrada contar con personas que valoran la calidad, el
+            diseño y el compromiso que ponemos en cada uno de nuestros artículos. Esta información nos permitirá
+            brindarle una mejor atención y mantenernos en contacto con usted para futuras novedades y beneficios
+            exclusivos.</h2>
+        
+    </div>
+
+    <div class="formulario-seccion">
+        <h1 class="formulario-titulo">Formulario</h1>
+        <form class="formulario-cuerpo">
+            <div class="fila">
+                <div class="campo">
+                    <input type="text" name="nombre" placeholder="Nombre" required>
+                </div>
+                <div class="campo">
+                    <input type="text" name="apellido" placeholder="Apellido" required>
+                </div>
+            </div>
+            <div class="fila">
+                <div class="campo">
+                    <input type="text" name="ciudad" placeholder="Ciudad" required>
+                </div>
+                <div class="campo">
+                    <input type="email" name="correo" placeholder="Correo" required>
+                </div>
+            </div>
+
+            <textarea name="comentario" rows="4" placeholder="Déjanos tu comentario..." required></textarea>
+            <button type="submit" class="boton-enviar">Enviar</button>
+        </form>
+    </div>
+
+    <div class="recomendaciones-seccion">
+        <h4>Recomendaciones</h4>
+        <h1 class="recomendaciones-titulo"><i>¿CON QUÉ FRECUENCIA DEBERÍAMOS PUBLICAR?</i></h1>
+        <div class="container-barras">
+            <div class="item">
+                
+                <button class="label">Reels</button>
+                <span class="text">4-5 veces por semana</span>
+                <div class="bar-container">
+                    <div class="bar reels"></div>
+                </div>
+            </div>
+
+            <div class="item">
+                <button class="label">Historias</button>
+                <span class="text">3-4 veces al día</span>
+                <div class="bar-container">
+                    <div class="bar historias"></div>
+                </div>
+            </div>
+
+            <div class="item">
+                <button class="label">Post</button>
+                <span class="text">2-3 veces a la semana</span>
+                <div class="bar-container">
+                    <div class="bar post"></div>
+                </div>
+            </div>
+            <div class="item">
+                <button class="label">Live</button>
+                <span class="text">3-4 veces por semana</span>
+                <div class="bar-container">
+                    <div class="bar live"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="sorteo-seccion">
+        <div class="container-sorteo">
+            <h1 class="title">SORTEO</h1>
+            <h2 class="subtitle">¿CÓMO PARTICIPAR?</h2>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="heart-container">
+                        <span class="step-number">1</span>
+                    </div>
+                    <p class="step-text">Síguenos en Instagram</p>
+                </div>
+                <div class="step">
+                    <div class="heart-container">
+                        <span class="step-number">2</span>
+                    </div>
+                    <p class="step-text">Dale like a este post</p>
+                </div>
+                <div class="step">
+                    <div class="heart-container">
+                        <span class="step-number">3</span>
+                    </div>
+                    <p class="step-text">Nombra a dos amigos en comentarios</p>
+                </div>
+            </div>
+            <div class="announcement">
+                <p>ANUNCIAREMOS LOS GANADORES EL 19/09/25</p>
+            </div>
+        </div><!-- Sección de Testimonios -->
+<div class="testimonios-seccion">
+    <h1 class="testimonios-titulo">Lo que dicen nuestros clientes</h1>
+    <div id="testimonio-activo" class="testimonio">
+        <p class="testimonio-texto"></p>
+        <p class="testimonio-autor"></p>
+    </div>
+</div>
+
+<!-- Botón "Ir arriba" -->
+<button id="btn-arriba" title="Volver arriba">⬆️</button>
+
+
+    </div>
+
+    <div class="footer">@Jarusa.Oficial</div>
+</body>
+
+</html>
+
+<script>
+    document.querySelector('.formulario-cuerpo').addEventListener('submit', function (e) {
+        e.preventDefault(); // Previene el envío real
+        lanzarEmojis();
+
+        // Aquí puedes poner lógica para enviar datos si estás usando backend
+
+        // Limpiar el formulario (opcional)
+        this.reset();
+    });
+
+    function lanzarEmojis() {
+        const emojis = ['😊', '🥰', '🌟', '💖', '✨', '🎉'];
+        for (let i = 0; i < 30; i++) {
+            const emoji = document.createElement('div');
+            emoji.classList.add('emoji-flotante');
+            emoji.innerText = emojis[Math.floor(Math.random() * emojis.length)];
+            emoji.style.left = Math.random() * 100 + 'vw';
+            emoji.style.animationDuration = (Math.random() * 2 + 3) + 's';
+            document.body.appendChild(emoji);
+
+            setTimeout(() => {
+                emoji.remove();
+            }, 5000);
+        }
+    }
+</script>
+
